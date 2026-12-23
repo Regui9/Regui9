@@ -38,7 +38,7 @@ Java · JavaFX · MySQL · JDBC · DAO
 
 [Source code](https://github.com/Grupo-progra-2/tpFinal)
 
-### 04 / VUELA
+### 04 / [Emiliano Reguilón — Personal Portfolio](https://emilianoreguilon.vercel.app)
 
 An interactive personal portfolio inspired by the evolution of technology, from paper and typewriters to modern digital interfaces.
 
@@ -89,4 +89,4 @@ English — Advanced
 
 ## Contact
 
-[Email](mailto:reguilon09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/emiliano-reguilon/)
+[Portfolio](https://emilianoreguilon.vercel.app) · [Email](mailto:reguilon09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/emiliano-reguilon/)
